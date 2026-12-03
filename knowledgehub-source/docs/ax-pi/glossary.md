@@ -75,3 +75,11 @@ sources:
 | 모듈형 온톨로지 | — | Modular Ontology | 온톨로지를 재사용 가능한 모듈로 분리하는 설계 방식 | [상세](./ai-ready-data.md) |
 | 지식 접근 계층 | — | Knowledge Access Layer | 업무 목적과 권한에 맞춰 지식 검색 및 질의를 제공하는 논리적 계층 | [상세](./ai-ready-data.md) |
 | 부분 그래프 | — | Subgraph | 전체 그래프의 일부 노드와 관계로 구성된 그래프 | [상세](./ai-ready-data.md) |
+| 개체 식별 및 통합 | ER | Entity Resolution | 서로 다른 레코드가 동일한 현실 개체를 나타내는지 판단하고 연결하는 기술 | [상세](./entity-resolution.md) |
+| 규칙 기반 매칭 | — | Deterministic Matching | 명시적인 식별자와 규칙을 이용한 개체 매칭 | [상세](./entity-resolution.md) |
+| 확률 기반 매칭 | — | Probabilistic Matching | 속성별 일치 증거와 식별력을 종합하는 개체 매칭 | [상세](./entity-resolution.md) |
+| 대표 식별자 | — | Canonical ID | 동일 개체를 일관되게 참조하기 위한 대표 식별자 | [상세](./entity-resolution.md) |
+| 후보 생성 | — | Candidate Generation | 전체 비교 대신 매칭 가능성이 있는 후보를 선별하는 단계 | [상세](./entity-resolution.md) |
+| 데이터 정규화 | — | Data Normalization | 비교를 위해 데이터 표현 형식과 단위를 일관되게 변환하는 과정 | [상세](./entity-resolution.md) |
+| 기준정보 관리 | MDM | Master Data Management | 핵심 업무 개체의 기준정보를 일관되게 관리하는 체계 | [상세](./entity-resolution.md) |
+| 온톨로지 매핑 | — | Ontology Mapping | 원천 데이터와 온톨로지 개념 및 속성의 대응 관계를 정의하는 작업 | [상세](./entity-resolution.md) |
