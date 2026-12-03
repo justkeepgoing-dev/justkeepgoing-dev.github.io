@@ -1,17 +1,17 @@
 ---
 id: ax-pi
-title: AX/PI
+title: AX
 category: ax-pi
-tags: [AX, PI]
-summary: AI 전환(AX)과 프로세스 혁신(PI)을 위한 온톨로지, 지식 그래프, AI Ready Data 학습 정리
+tags: [AX]
+summary: AI 전환(AX)을 위한 온톨로지, 지식 그래프, AI Ready Data 학습 정리
 updated: 2026-12-03
 icon: network
 order: 1
 ---
 
-# AX/PI
+# AX
 
-AX(AI Transformation, AI 전환)와 PI(Process Innovation, 프로세스 혁신)를 준비하면서 학습한 내용을 정리합니다. 업무 데이터를 AI Agent가 이해하고 활용할 수 있게 만드는 방법, 그리고 그 기반이 되는 Ontology(온톨로지)와 Knowledge Graph(KG, 지식 그래프)를 다룹니다.
+AX(AI Transformation, AI 전환)에 필요한 개념과 실무 방법을 정리합니다. 업무 데이터를 AI Agent가 이해하고 활용할 수 있게 만드는 방법, 그리고 그 기반이 되는 Ontology(온톨로지)와 Knowledge Graph(KG, 지식 그래프)를 다룹니다.
 
 > 이 섹션의 사례는 모두 **일반 학습 내용과 가상 예시**입니다. 실제 회사 데이터나 내부 시스템 정보는 포함하지 않습니다.
 

@@ -1,10 +1,10 @@
 ---
 id: ax-pi.glossary
-title: AX/PI 용어 사전
+title: AX 용어 사전
 category: ax-pi
 tags: [용어사전, 온톨로지, 지식그래프, 시맨틱웹]
 summary: Ontology, KG, RDF, RDFS, OWL, SPARQL, Protégé, Neo4j 등 핵심 용어의 한 줄 정의
-updated: 2026-12-02
+updated: 2026-12-03
 order: 0
 related: [ax-pi.ontology, ax-pi.knowledge-graph, ax-pi.rdf-rdfs-owl, ax-pi.ai-ready-data]
 aliases: [용어집, glossary]
@@ -30,7 +30,7 @@ sources:
     checked: 2026-12-01
 ---
 
-# AX/PI 용어 사전
+# AX 용어 사전
 
 용어마다 **한 줄 정의**만 둡니다. 자세한 설명은 오른쪽 열의 상세 문서에서 확인하세요.
 
@@ -47,8 +47,8 @@ sources:
 | 트리플 | — | Triple | 주어(Subject)–술어(Predicate)–목적어(Object) 세 요소로 이루어진 RDF의 최소 진술 단위 | [RDF/RDFS/OWL](./rdf-rdfs-owl.md) |
 | 추론 | — | Reasoning / Inference | 명시된 사실과 온톨로지 규칙으로부터 명시되지 않은 사실을 논리적으로 도출하는 과정 | [RDF/RDFS/OWL](./rdf-rdfs-owl.md) |
 | AI Ready Data | — | AI Ready Data | AI Agent가 업무 맥락 안에서 정확히 찾고 해석하고 활용할 수 있도록 의미·품질·연결이 정리된 데이터 | [AI Ready Data 구축](./ai-ready-data.md) |
-| AX | AX | AI Transformation | AI를 업무와 조직 운영 전반에 적용해 일하는 방식을 전환하는 활동 | [AX/PI 개요](./index.md) |
-| PI | PI | Process Innovation | 업무 프로세스를 근본적으로 재설계해 성과를 개선하는 활동 | [AX/PI 개요](./index.md) |
+| AX | AX | AI Transformation | AI를 업무와 조직 운영 전반에 적용해 일하는 방식을 전환하는 활동 | [AX 개요](./index.md) |
+| PI | PI | Process Innovation | 업무 프로세스를 근본적으로 재설계해 성과를 개선하는 활동 | — |
 | LLM | LLM | Large Language Model | 대규모 텍스트로 학습해 자연어를 이해·생성하는 대형 언어 모델 | [AI Ready Data 구축](./ai-ready-data.md) |
 | 시맨틱 | — | Semantics | 데이터와 개념이 업무 맥락에서 무엇을 뜻하는지 나타내는 의미 | [상세](./ontology.md) |
 | 시맨틱 레이어 | — | Semantic Layer | 원천 데이터 구조를 업무 용어·지표·관계로 추상화하여 일관되게 활용하게 하는 계층 | [상세](./ai-ready-data.md) |
