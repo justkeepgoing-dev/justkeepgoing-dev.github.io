@@ -4,7 +4,7 @@ title: AX 용어 사전
 category: ax-pi
 tags: [용어사전, 온톨로지, 지식그래프, 시맨틱웹]
 summary: Ontology, KG, RDF, RDFS, OWL, SPARQL, Protégé, Neo4j 등 핵심 용어의 한 줄 정의
-updated: 2026-12-03
+updated: 2026-12-04
 order: 0
 related: [ax-pi.ontology, ax-pi.knowledge-graph, ax-pi.rdf-rdfs-owl, ax-pi.ai-ready-data]
 aliases: [용어집, glossary]
@@ -83,3 +83,13 @@ sources:
 | 데이터 정규화 | — | Data Normalization | 비교를 위해 데이터 표현 형식과 단위를 일관되게 변환하는 과정 | [상세](./entity-resolution.md) |
 | 기준정보 관리 | MDM | Master Data Management | 핵심 업무 개체의 기준정보를 일관되게 관리하는 체계 | [상세](./entity-resolution.md) |
 | 온톨로지 매핑 | — | Ontology Mapping | 원천 데이터와 온톨로지 개념 및 속성의 대응 관계를 정의하는 작업 | [상세](./entity-resolution.md) |
+| 메타데이터 지식 그래프 | — | Metadata Knowledge Graph | 테이블·컬럼·쿼리 등 데이터 자산과 관계 및 근거를 그래프로 표현한 모델 | [상세](./metadata-relationship-discovery.md) |
+| 관계 발견 | — | Relationship Discovery | 데이터 자산 간 구조·사용·의미 관계의 후보를 탐색하는 작업 | [상세](./metadata-relationship-discovery.md) |
+| SQL 파싱 | — | SQL Parsing | SQL 구문을 구조화해 테이블·컬럼·조인 조건 등을 추출하는 과정 | [상세](./metadata-relationship-discovery.md) |
+| 질의 이력 | — | Query History | 실행된 질의와 관련 사용 정보를 기록한 이력 | [상세](./metadata-relationship-discovery.md) |
+| 데이터 프로파일링 | — | Data Profiling | 데이터의 고유성·결측률·분포·값 포함 관계 등을 조사하는 작업 | [상세](./metadata-relationship-discovery.md) |
+| 카디널리티 | — | Cardinality | 관계에서 한 개체가 연결되는 상대 개체 수의 특성 | [상세](./metadata-relationship-discovery.md) |
+| 커뮤니티 탐지 | — | Community Detection | 그래프에서 연결 패턴을 기반으로 연관성이 높은 노드 집단을 찾는 기법 | [상세](./metadata-relationship-discovery.md) |
+| 그래프 군집화 | — | Graph Clustering | 그래프의 구조나 속성에 따라 노드를 그룹화하는 방법 | [상세](./metadata-relationship-discovery.md) |
+| 행의 단위 | — | Grain | 테이블의 한 행이 나타내는 업무 개체 또는 사건의 수준 | [상세](./metadata-relationship-discovery.md) |
+| 혼합 구축 전략 | — | Hybrid Strategy | 데이터 기반 탐색과 업무 목적 기반 설계를 결합하는 접근 방식 | [상세](./metadata-relationship-discovery.md) |
