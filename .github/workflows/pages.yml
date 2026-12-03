@@ -1,0 +1,49 @@
+name: Build and deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: knowledgehub-source/package-lock.json
+      - name: Validate and build KnowledgeHub
+        working-directory: knowledgehub-source
+        run: |
+          npm ci --ignore-scripts
+          npm run check
+      - name: Assemble the public site
+        run: |
+          mkdir -p _site/knowledge-hub
+          cp -a .nojekyll index.html app-ads.txt downloads privacy hermes-studio _site/
+          cp -a knowledgehub-source/docs/.vitepress/dist/. _site/knowledge-hub/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
