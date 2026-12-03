@@ -93,3 +93,11 @@ sources:
 | 그래프 군집화 | — | Graph Clustering | 그래프의 구조나 속성에 따라 노드를 그룹화하는 방법 | [상세](./metadata-relationship-discovery.md) |
 | 행의 단위 | — | Grain | 테이블의 한 행이 나타내는 업무 개체 또는 사건의 수준 | [상세](./metadata-relationship-discovery.md) |
 | 혼합 구축 전략 | — | Hybrid Strategy | 데이터 기반 탐색과 업무 목적 기반 설계를 결합하는 접근 방식 | [상세](./metadata-relationship-discovery.md) |
+| 개념 검증 | PoC | Proof of Concept | 제한된 범위에서 기술 및 업무 적용 가능성을 검증하는 활동 | [상세](./relationship-discovery-poc.md) |
+| 테이블 목록 | — | Table Inventory | 분석 범위에 포함되는 테이블과 뷰 등 데이터 자산의 목록 | [상세](./relationship-discovery-poc.md) |
+| 기본키 | PK | Primary Key | 테이블 내 행을 고유하게 식별하는 키 | [상세](./relationship-discovery-poc.md) |
+| 외래키 | FK | Foreign Key | 다른 테이블 또는 같은 테이블의 참조 키를 가리키는 제약 | [상세](./relationship-discovery-poc.md) |
+| 개체 관계 다이어그램 | ERD | Entity Relationship Diagram | 개체와 속성 및 관계를 시각적으로 표현하는 모델 | [상세](./relationship-discovery-poc.md) |
+| 추출·변환·적재 | ETL | Extract, Transform, Load | 원천 데이터를 추출하고 변환하여 대상 저장소에 적재하는 과정 | [상세](./relationship-discovery-poc.md) |
+| 데이터 정의 언어 | DDL | Data Definition Language | 테이블 등 데이터베이스 객체의 구조를 정의하는 언어 | [상세](./relationship-discovery-poc.md) |
+| JSON Lines | JSONL | JSON Lines | 한 줄마다 독립적인 JSON 값을 저장하는 텍스트 형식 | [상세](./relationship-discovery-poc.md) |
