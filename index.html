@@ -1,61 +1,21 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JustKeepGoing Dev</title>
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
-      background: linear-gradient(135deg, #1e1f29, #24283b, #292e49);
-      color: #fff;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      overflow: hidden;
-    }
-    h1 {
-      font-size: 2.8rem;
-      margin-bottom: 0.8rem;
-      background: linear-gradient(to right, #00eaff, #5fff9f);
-      background-clip: text;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    p {
-      font-size: 1.1rem;
-      color: #c8d3e0;
-      max-width: 500px;
-      line-height: 1.6;
-    }
-    .neon {
-      font-weight: bold;
-      text-shadow:
-        0 0 5px #00ffff,
-        0 0 10px #00ffff,
-        0 0 20px #00ffff;
-      animation: flicker 2s infinite alternate;
-    }
-    @keyframes flicker {
-      from { opacity: 1; }
-      to { opacity: 0.8; }
-    }
-    footer {
-      position: absolute;
-      bottom: 20px;
-      font-size: 0.85rem;
-      color: #7e8aa2;
-    }
-  </style>
-</head>
-<body>
-  <h1 class="neon">JustKeepGoing Dev</h1>
-  <p>Flutter를 공부하며 앱 개발을 이어가는 개발자의 공간입니다.<br>
-     아이디어를 코드로, 코드를 현실로 만들어갑니다.</p>
-  <footer>© 2025 JustKeepGoing · Built with 💙 Flutter</footer>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOLAR GRAPH</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050910;color:#829bab;font:12px/1.7 ui-monospace,monospace}canvas{display:block;width:100%;height:100%;touch-action:none}header,footer{position:fixed;pointer-events:none;left:clamp(12px,3vw,40px);right:clamp(12px,3vw,40px);display:flex;justify-content:space-between;gap:12px}header{top:18px}footer{bottom:18px;align-items:end}strong{color:#c4dce9;letter-spacing:.18em;font-weight:500}small{display:block;color:#607889}#clock{font-size:clamp(20px,3vw,34px);color:#c4dce9;letter-spacing:.08em;font-variant-numeric:tabular-nums}#date{text-align:right}#info{max-width:55%}@media(max-width:500px){body{font-size:10px}header,footer{gap:5px}#clock{font-size:20px}}
+</style></head><body><canvas id="space" aria-label="Animated interactive solar system graph"></canvas><header><div><strong>SOLAR_GRAPH</strong><small>RELATIONSHIP ENGINE / ACTIVE</small></div><div>● ONLINE<small>LOCAL SIMULATION</small></div></header><footer><div id="info">SELECT A NODE<small>PLANETARY RELATIONSHIPS</small></div><div><div id="clock"></div><small id="date"></small></div></footer><script>
+'use strict';
+const c=document.getElementById('space'),g=c.getContext('2d'),info=document.getElementById('info');
+const planets=[['Mercury',.19,3,'#a4b1c0',.24],['Venus',.30,5,'#c9ac73',.16],['Earth',.41,6,'#65b6ec',.125],['Mars',.52,4,'#ce7662',.095],['Jupiter',.65,11,'#b99a80',.055],['Saturn',.77,9,'#dec68d',.04],['Uranus',.89,6,'#7fc7cf',.025],['Neptune',1,6,'#5e89d3',.015]];
+let w,h,dpr,positions=[],selected='',start=performance.now(),stars=Array.from({length:180},()=>[Math.random(),Math.random(),Math.random()]);
+function resize(){w=c.clientWidth;h=c.clientHeight;dpr=Math.min(devicePixelRatio||1,2);c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);g.setTransform(dpr,0,0,dpr,0,0)}
+addEventListener('resize',resize);resize();
+function line(x,y,X,Y,color){g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.strokeStyle=color;g.stroke()}
+function node(name,x,y,r,color,type,parent){positions.push({name,x,y,r,type,parent});g.beginPath();g.arc(x,y,r+5,0,Math.PI*2);g.strokeStyle=selected===name?'#d5f4ff':color+'55';g.stroke();g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=color;g.shadowColor=color;g.shadowBlur=selected===name?22:9;g.fill();g.shadowBlur=0;g.textAlign='center';g.font=(w<500?10:12)+'px monospace';g.fillStyle=selected===name?'#fff':'#91a7b8';g.fillText(name,x,y-r-10)}
+function frame(now){const t=(now-start)/1000,x=w/2,y=h/2,rx=Math.max(20,w/2-Math.min(65,w*.12)),ry=Math.max(20,h/2-Math.min(100,h*.22)),R=Math.min(rx,ry*1.6),V=Math.min(ry,R*.86),scale=Math.max(.7,Math.min(1.5,Math.min(w,h)/550));positions=[];g.fillStyle='#050910';g.fillRect(0,0,w,h);g.lineWidth=.6;
+for(let i=0;i<w;i+=40)line(i,0,i,h,'#0c1621');for(let i=0;i<h;i+=40)line(0,i,w,i,'#0c1621');
+for(const [a,b,z] of stars){g.fillStyle='rgba(164,195,220,'+(.12+z*.28)+')';g.fillRect(a*w,b*h,z> .94?2:1,z>.94?2:1)}
+for(const p of planets){g.beginPath();g.ellipse(x,y,R*p[1],V*p[1],0,0,Math.PI*2);g.strokeStyle='#203041';g.stroke()}
+for(let i=0;i<planets.length;i++){const p=planets[i],a=i*2.399+t*p[4],px=x+Math.cos(a)*R*p[1],py=y+Math.sin(a)*V*p[1],active=selected===p[0]||selected==='Sun';line(x,y,px,py,active?'#659cba':'#344656');let f=(t*.23+i*.13)%1;g.beginPath();g.arc(px+(x-px)*f,py+(y-py)*f,1.5,0,Math.PI*2);g.fillStyle=active?'#a7e8ff':'#577f99';g.fill();if(active&&selected!=='Sun'){g.font='9px monospace';g.textAlign='center';g.fillStyle='#8eb5cc';g.fillText('ORBITS',(x+px)/2,(y+py)/2-5)}node(p[0],px,py,p[2]*scale,p[3],'PLANET','Sun');if(p[0]==='Saturn'){g.beginPath();g.ellipse(px,py,15*scale,4*scale,-.35,0,Math.PI*2);g.strokeStyle='#dec68d88';g.stroke()}if(p[0]==='Earth'){let ma=t*.7,mx=px+Math.cos(ma)*23*scale,my=py+Math.sin(ma)*18*scale;line(px,py,mx,my,'#527084');node('Moon',mx,my,2.5*scale,'#aeb6c1','SATELLITE','Earth')}}
+node('Sun',x,y,13*scale,'#f9cb71','STAR','');requestAnimationFrame(frame)}
+c.addEventListener('pointerdown',e=>{const p=positions.map(n=>({...n,d:Math.hypot(n.x-e.clientX,n.y-e.clientY)})).sort((a,b)=>a.d-b.d)[0];if(!p||p.d>Math.max(22,p.r+9)){selected='';info.innerHTML='SELECT A NODE<small>PLANETARY RELATIONSHIPS</small>';return}selected=p.name;info.textContent=p.name.toUpperCase()+' / '+p.type;const s=document.createElement('small');s.textContent=p.parent?'('+p.name+') -[ORBITS]-> ('+p.parent+')':'8 PLANETARY RELATIONSHIPS';info.append(s)});
+function clock(){const d=new Date();document.getElementById('clock').textContent=d.toLocaleTimeString('en-GB',{hour12:false});document.getElementById('date').textContent=d.toLocaleDateString('en-CA')+' / LOCAL TIME'}clock();setInterval(clock,250);requestAnimationFrame(frame);
+</script></body></html>
